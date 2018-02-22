@@ -1,7 +1,7 @@
 BLIS has a [new BLAS-like API](https://github.com/flame/blis/wiki/BLISAPIQuickReference) that can be used for BLAS-equivalent operations. This API also provides some additional operations compared to what is available with the traditional BLAS API. At the same time, BLIS also includes a BLAS compatibility layer which gives application developers access to BLIS implementations via [traditional BLAS API calls](http://www.netlib.org/blas/#_blas_routines), that can be used in FORTRAN as well as C code. BLIS also provides a [CBLAS API](http://www.netlib.org/lapack/explore-html/index.html) (navigate LAPACK > Files > File List > CBLAS), which is a C-style interface for BLAS, that can be called from C code.
 
 ### Using BLIS with FORTRAN code through standard BLAS API
-BLIS can be used with FORTRAN applications through the standard BLAS API. 
+BLIS can be used with FORTRAN applications through [the standard BLAS API](http://www.netlib.org/blas/#_blas_routines). 
 
 For example, see below, FORTRAN code that does double precision general matrix-matrix multiplication. It calls the 'DGEMM' BLAS API function to accomplish this. An example command to compile it and link with the BLIS library is also shown below the code. 
 
