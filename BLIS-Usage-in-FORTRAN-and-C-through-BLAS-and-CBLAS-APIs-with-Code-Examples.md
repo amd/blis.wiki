@@ -131,7 +131,7 @@ Example compilation command, for the above code, with gcc compiler:
 
 
 #### Using BLIS with CBLAS API
-Shown below is the C code using CBLAS APIs for the same functionality listed above. CBLAS API can be looked up over [here](http://www.netlib.org/lapack/explore-html/index.html) (navigate LAPACK > Files > File List > CBLAS). Note that (a) CBLAS Layout option allows us to choose between row-major and column-major layouts (row-major layout is used in the example, which is in line with C-style), (b) the function arguments can be passed by value also, and (c) "cblas.h" is included as a header. An example command to compile it and link with the BLIS library is also shown below the code.
+Shown below is the C code using CBLAS APIs for the same functionality listed above. CBLAS API can be looked up over [here](http://www.netlib.org/lapack/explore-html/index.html) (navigate LAPACK > Files > File List > CBLAS). Note that (a) CBLAS Layout option allows us to choose between row-major and column-major layouts (row-major layout is used in the example, which is in line with C-style), (b) the function arguments can be passed by value also, and (c) "cblas.h" is included as a header. An example command to compile it and link with the BLIS library is also shown below the code. Also, note that, in order to get CBLAS API with BLIS, one has to supply the flag '--enable-cblas' to the 'configure' command while building the BLIS library.
 
 ```C
 // File: CBLAS_DGEMM_usage.c
